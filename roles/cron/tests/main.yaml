@@ -1,0 +1,7 @@
+---
+- name: Add disk usage cron job
+  cron:
+    name: "daily disk report"
+    minutes: "5"
+    hour: "0"
+    job: "df -h > /opt/app/disk_report.txt"

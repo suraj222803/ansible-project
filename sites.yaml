@@ -1,0 +1,10 @@
+---
+- name: Ansible Project
+  hosts: localhost
+  become: yes
+  roles:
+    - user
+    - packages
+    - services
+    - files
+    - cron

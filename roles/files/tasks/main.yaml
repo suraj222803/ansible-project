@@ -1,0 +1,10 @@
+---
+- name: create directory
+  file:
+        path: /opt/app
+        state: directory
+        mode: '0755'
+- name: create file
+  copy:
+    content: "welcome to my project"
+    dest: /opt/app/info.txt

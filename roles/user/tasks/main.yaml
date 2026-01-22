@@ -1,0 +1,7 @@
+---
+- name: Create user
+  user:
+    name: devops
+    comment: "devops user"
+    shell: /bin/bash
+    create_home: yes
